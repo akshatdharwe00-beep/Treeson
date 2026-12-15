@@ -1,0 +1,125 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071c16;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #09271c;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 {
+    color: #69e69a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    color: #69e69a;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    linear-gradient(#001b1a88, #001b1a99),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1600")
+    center/cover;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    color: #9affb9;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn, button {
+    display: inline-block;
+    background: #36bd75;
+    color: #071c16;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover, button:hover {
+    background: #9affb9;
+}
+
+.content {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.content h2 {
+    color: #69e69a;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.content p {
+    color: #c7ded2;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.content img {
+    width: 100%;
+    max-width: 950px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.nature-fact {
+    text-align: center;
+    padding: 55px 20px;
+    background: #103c2b;
+}
+
+.nature-fact h2 {
+    margin-bottom: 20px;
+}
+
+.nature-fact p {
+    margin-bottom: 25px;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #04120e;
+    color: #a8c9b5;
+    line-height: 2;
+}
